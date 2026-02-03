@@ -1,0 +1,14 @@
+
+chdir(/etc/vim)
+fchdir() to previous dir
+sourcing "/etc/vim/vimrc.tiny"
+finished sourcing /etc/vim/vimrc.tiny
+chdir(/home/amitrana)
+fchdir() to previous dir
+could not source "$HOME/.vimrc"
+chdir(/home/amitrana/.vim)
+fchdir() to previous dir
+could not source "~/.vim/vimrc"
+chdir(/home/amitrana)
+fchdir() to previous dir
+could not source "$HOME/.exrc"
